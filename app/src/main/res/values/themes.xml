@@ -1,0 +1,19 @@
+<resources>
+
+    <style name="Base.Theme.HelloWorldApp" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Toolbar color -->
+        <item name="colorPrimary">@color/purple_500</item>
+
+        <!-- Status bar (very top) color -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+
+        <!-- Make status bar icons white -->
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <style name="Theme.HelloWorldApp" parent="Base.Theme.HelloWorldApp" />
+
+</resources>
+
